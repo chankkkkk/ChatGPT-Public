@@ -1,0 +1,12 @@
+# Custom DIRECT rules for Loon
+# Apple account authentication
+DOMAIN,gsa.apple.com
+DOMAIN,idmsa.apple.com
+DOMAIN,appleid.apple.com
+DOMAIN,account.apple.com
+DOMAIN,register.appattest.apple.com
+# Existing local DIRECT rules
+DOMAIN,gspe19-cn-ssl.ls.apple.com
+DOMAIN-SUFFIX,api.palera.in
+DOMAIN-SUFFIX,mail.icloud.com.cn
+DOMAIN-KEYWORD,freeok
